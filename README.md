@@ -7,7 +7,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-tal3at-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tal3at/)
 [![Email](https://img.shields.io/badge/Email-Outlook-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:talaatelshazly2013@outlook.com)
 [![Location](https://img.shields.io/badge/Location-Giza%2C%20Egypt-2EA043?style=flat-square&logo=googlemaps&logoColor=white)](#)
-[![Open Source](https://img.shields.io/badge/TalebElm-10%2B%20Merged%20PRs-512BD4?style=flat-square&logo=github)](https://github.com/Tawjjeh/TalebElm/pulls?q=is%3Apr+author%3ATalaatElshazly+is%3Amerged)
+[![Open Source PRs](https://img.shields.io/badge/TalebElm-10%2B%20Merged%20PRs-512BD4?style=flat-square&logo=github)](https://github.com/Tawjjeh/TalebElm/pulls?q=is%3Apr+author%3ATalaatElshazly+is%3Amerged)
+[![Bug Reports](https://img.shields.io/badge/Bug%20Reports-6%20Filed-D97706?style=flat-square&logo=github)](https://github.com/Tawjjeh/TalebElm/issues?q=is%3Aissue+author%3ATalaatElshazly)
 
 </div>
 
@@ -17,7 +18,7 @@
 
 I'm a **Junior .NET Backend Developer** from **Giza, Egypt**, holding a **Postgraduate Professional Diploma in Web Programming** (2025) and a **B.Com in Accounting** (2024) from Kafrelsheikh University. I focus on building secure, maintainable, well-tested RESTful APIs using **C#, ASP.NET Core, Clean Architecture, CQRS (MediatR), EF Core, and SQL Server**.
 
-- 🔭 Active Open-Source Contributor to [**Tawjjeh/TalebElm**](https://github.com/Tawjjeh/TalebElm) (**10+ merged PRs** & **5 bug reports**) — a `.NET 10` Clean Architecture learning platform.
+- 🔭 Active Open-Source Contributor to [**Tawjjeh/TalebElm**](https://github.com/Tawjjeh/TalebElm) (**10+ merged PRs**, **6 bug reports**, and **2 architecture discussions**) — a `.NET 10` Clean Architecture learning platform.
 - 🎓 Completing **Level 3 (Final Level)** of the **Tawjeh Academy .NET Backend Mentorship** alongside **Microsoft Dynamics 365 F&O** development training at **Pioneers**.
 - 💼 Bring **1.5+ years** of real-world business & ERP domain experience (multi-warehouse inventory workflows & financial data validation).
 - 📫 Open to full-time **Junior .NET Backend Developer** roles (On-site / Hybrid / Remote) — reach me via [**LinkedIn**](https://www.linkedin.com/in/tal3at/) or [**talaatelshazly2013@outlook.com**](mailto:talaatelshazly2013@outlook.com).
@@ -58,11 +59,13 @@ I'm a **Junior .NET Backend Developer** from **Giza, Egypt**, holding a **Postgr
 
 ### 🚀 Highlighted Open-Source Contributions
 
-#### [Tawjjeh/TalebElm](https://github.com/Tawjjeh/TalebElm) — `.NET 10` Clean Architecture Learning Platform *(10+ Merged PRs · 5 Bug Reports)*
+#### [Tawjjeh/TalebElm](https://github.com/Tawjjeh/TalebElm) — `.NET 10` Clean Architecture Learning Platform *(10+ Merged PRs · 6 Bug Reports · 2 Architecture Discussions)*
 - **SSRF-Safe Link Health Checker** ([#593](https://github.com/Tawjjeh/TalebElm/pull/593)): Engineered `ILinkHealthChecker` using `SocketsHttpHandler.ConnectCallback` to prevent DNS rebinding (TOCTOU), block private/reserved IPv4 & IPv6 transition ranges (NAT64, 6to4, Teredo), and enforce atomic per-host request spacing.
 - **Scheduled Background Health Sweeps** ([#594](https://github.com/Tawjjeh/TalebElm/pull/594)): Built `LinkHealthCheckHostedService` + `IResourceLinkHealthSweepService` with configurable options and unit tests.
 - **End-to-End Cancellation Propagation** ([#590](https://github.com/Tawjjeh/TalebElm/pull/590), [#591](https://github.com/Tawjjeh/TalebElm/pull/591), [#592](https://github.com/Tawjjeh/TalebElm/pull/592)): Threaded cooperative `CancellationToken` support across `ExamService`, `TrackService`, and `UserService` and their repositories.
-- **Validation, Security & Bug Fixes** ([#470](https://github.com/Tawjjeh/TalebElm/pull/470), [#471](https://github.com/Tawjjeh/TalebElm/pull/471), [#472](https://github.com/Tawjjeh/TalebElm/pull/472), [#474](https://github.com/Tawjjeh/TalebElm/pull/474), [#475](https://github.com/Tawjjeh/TalebElm/pull/475), [#476](https://github.com/Tawjjeh/TalebElm/pull/476)): Patched pagination integer overflow, hardened FluentValidation rules, expanded exception middleware & repository tests, and diagnosed 5 production defects (`Issues #612–#616`).
+- **Validation, Security & Reliability Fixes** ([#470](https://github.com/Tawjjeh/TalebElm/pull/470), [#471](https://github.com/Tawjjeh/TalebElm/pull/471), [#472](https://github.com/Tawjjeh/TalebElm/pull/472), [#474](https://github.com/Tawjjeh/TalebElm/pull/474), [#475](https://github.com/Tawjjeh/TalebElm/pull/475), [#476](https://github.com/Tawjjeh/TalebElm/pull/476)): Patched pagination integer overflow, hardened FluentValidation rules, and expanded exception middleware & repository test coverage.
+- **Codebase Audits & Bug Reports** ([#612](https://github.com/Tawjjeh/TalebElm/issues/612)–[#616](https://github.com/Tawjjeh/TalebElm/issues/616), [#667](https://github.com/Tawjjeh/TalebElm/issues/667)): Diagnosed 6 defects across validation, repository filtering, enrollment guards, in-memory progress scans, and duplicate `AddAuthorization` registration in `Program.cs`.
+- **Architecture & Roadmap Discussions** ([#668](https://github.com/Tawjjeh/TalebElm/discussions/668), [#669](https://github.com/Tawjjeh/TalebElm/discussions/669)): Proposed a **Blazor (.NET 10) + MudBlazor** Admin/Frontend authoring UI and an open-source autograding & problem-spec strategy for GitHub task templates.
 
 ---
 
@@ -75,12 +78,7 @@ I'm a **Junior .NET Backend Developer** from **Giza, Egypt**, holding a **Postgr
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TalaatElshazly&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Talaat's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TalaatElshazly&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</div>
+### 📊 GitHub Activity
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=TalaatElshazly&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
