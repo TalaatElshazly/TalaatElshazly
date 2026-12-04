@@ -19,7 +19,7 @@
 I'm a **Junior .NET Backend Developer** from **Giza, Egypt**, holding a **Postgraduate Professional Diploma in Web Programming** (2025) and a **B.Com in Accounting** (2024) from Kafrelsheikh University. I focus on building secure, maintainable, well-tested RESTful APIs using **C#, ASP.NET Core, Clean Architecture, CQRS (MediatR), EF Core, and SQL Server**.
 
 - 🔭 Active Open-Source Contributor to [**Tawjjeh/TalebElm**](https://github.com/Tawjjeh/TalebElm) (**10+ merged PRs**, **6 bug reports**, and **2 architecture discussions**) — a `.NET 10` Clean Architecture learning platform.
-- 🎓 Completing **Level 3 (Final Level)** of the **Tawjeh Academy .NET Backend Mentorship** alongside **Microsoft Dynamics 365 F&O** development training at **Pioneers**.
+- 🎓 Currently studying in **Level 3** of the **Tawjeh Academy .NET Backend Mentorship** alongside **Microsoft Dynamics 365 F&O** development training at **Pioneers**.
 - 💼 Bring **1.5+ years** of real-world business & ERP domain experience (multi-warehouse inventory workflows & financial data validation).
 - 📫 Open to full-time **Junior .NET Backend Developer** roles (On-site / Hybrid / Remote) — reach me via [**LinkedIn**](https://www.linkedin.com/in/tal3at/) or [**talaatelshazly2013@outlook.com**](mailto:talaatelshazly2013@outlook.com).
 
