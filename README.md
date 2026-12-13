@@ -79,6 +79,14 @@ I'm a **Junior .NET Backend Developer** from **Giza, Egypt**, holding a **Postgr
 
 ---
 
+### 🛡️ Engineering Focus
+
+- **Security by Default:** JWT access + HMAC-SHA256 refresh token rotation, GitHub OAuth with single-use signed state, dynamic RBAC, rate limiting, and SSRF-safe HTTP egress checks.
+- **Clean Architecture & Reliability:** Strict layer boundaries, `RFC 9457 ProblemDetails` error handling, transactional sibling ordering, and cooperative `CancellationToken` propagation end-to-end.
+- **Deterministic Testing:** High-signal xUnit unit and SQLite/ASP.NET Core integration test suites powered by offline fakes with zero flaky external dependencies.
+
+---
+
 ### 📊 GitHub Activity
 
 <div align="center">
